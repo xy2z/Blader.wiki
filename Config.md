@@ -1,5 +1,6 @@
 # Config
 Add your config files in the `config/` dir (`.php`, `.json` and `.ini` supported)
+
 After that, you can access them in your views and php files.
 
 **config/settings.php**
